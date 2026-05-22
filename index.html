@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Admin Dashboard</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <aside class="sidebar">
+    <h1>Nova<span>.</span></h1>
+
+    <nav>
+      <a class="nav-link active" data-page="dashboard">Dashboard</a>
+      <a class="nav-link" data-page="analytics">Analytics</a>
+      <a class="nav-link" data-page="users">Users</a>
+      <a class="nav-link" data-page="projects">Projects</a>
+      <a class="nav-link" data-page="settings">Settings</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <div>
+        <h2 id="page-title">Admin Dashboard</h2>
+        <p id="page-subtitle">Panel moderno de control y análisis</p>
+      </div>
+
+      <button id="exportBtn">Exportar reporte</button>
+    </header>
+
+    <section id="dashboard" class="page active-page">
+
+      <div class="cards">
+        <div class="card">
+          <p>Usuarios</p>
+          <h3>12,840</h3>
+          <span>+18% este mes</span>
+        </div>
+
+        <div class="card">
+          <p>Ventas</p>
+          <h3>S/ 48,200</h3>
+          <span>+24% crecimiento</span>
+        </div>
+
+        <div class="card">
+          <p>Proyectos</p>
+          <h3>36</h3>
+          <span>8 activos</span>
+        </div>
+
+        <div class="card">
+          <p>Conversión</p>
+          <h3>72%</h3>
+          <span>+9% mejora</span>
+        </div>
+      </div>
+
+      <div class="content-grid">
+        <div class="panel chart-panel">
+          <h3>Rendimiento mensual</h3>
+
+          <div class="bars">
+            <div style="height:45%"></div>
+            <div style="height:70%"></div>
+            <div style="height:55%"></div>
+            <div style="height:85%"></div>
+            <div style="height:65%"></div>
+            <div style="height:95%"></div>
+            <div style="height:75%"></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Actividad reciente</h3>
+
+          <ul class="activity">
+            <li><span></span> Nuevo usuario registrado</li>
+            <li><span></span> Proyecto actualizado</li>
+            <li><span></span> Venta completada</li>
+            <li><span></span> Reporte generado</li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="analytics" class="page">
+      <div class="panel">
+        <h3>Analytics Overview</h3>
+        <p class="text-muted">Rendimiento general de la plataforma.</p>
+
+        <div class="analytics-grid">
+          <div>
+            <h4>82%</h4>
+            <p>Engagement</p>
+          </div>
+
+          <div>
+            <h4>64%</h4>
+            <p>Retención</p>
+          </div>
+
+          <div>
+            <h4>91%</h4>
+            <p>Satisfacción</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="users" class="page">
+      <div class="panel">
+        <h3>Usuarios registrados</h3>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Usuario</th>
+              <th>Rol</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Sebastian</td>
+              <td>Admin</td>
+              <td><span class="badge success">Activo</span></td>
+            </tr>
+
+            <tr>
+              <td>Andrea</td>
+              <td>Editor</td>
+              <td><span class="badge warning">Pendiente</span></td>
+            </tr>
+
+            <tr>
+              <td>Luis</td>
+              <td>Viewer</td>
+              <td><span class="badge success">Activo</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="projects" class="page">
+      <div class="panel">
+        <h3>Proyectos recientes</h3>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Proyecto</th>
+              <th>Estado</th>
+              <th>Responsable</th>
+              <th>Progreso</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>GymSystem</td>
+              <td><span class="badge success">Activo</span></td>
+              <td>Sebastian</td>
+              <td>95%</td>
+            </tr>
+
+            <tr>
+              <td>BlackCut Studio</td>
+              <td><span class="badge warning">Diseño</span></td>
+              <td>Sebastian</td>
+              <td>80%</td>
+            </tr>
+
+            <tr>
+              <td>Nova Dashboard</td>
+              <td><span class="badge success">Activo</span></td>
+              <td>Sebastian</td>
+              <td>100%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="settings" class="page">
+      <div class="panel">
+        <h3>Configuración</h3>
+
+        <div class="settings-box">
+          <p>Modo visual</p>
+          <button id="themeBtn">Cambiar tema</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<div id="toast">Reporte exportado correctamente</div>
+
+<script src="JS/script.js"></script>
+</body>
+</html>
